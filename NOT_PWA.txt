@@ -1,0 +1,3 @@
+BabyLife App 2.2.0 PWA نيست.
+اين پروژه Flutter براي Android و iOS است و با Flutter به APK/AAB/IPA كامپايل مي‌شود.
+فقط Checkout/درگاه پرداخت براي سازگاري كامل با WooCommerce و درگاه فعلي سايت از URL امن سايت باز مي‌شود.
